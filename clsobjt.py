@@ -32,3 +32,5 @@ print(abir.dept)
 print(sourav)
 
 saad.rgstrn()
+abir.rgstrn()
+sourav.rgstrn()

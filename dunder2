@@ -1,0 +1,17 @@
+class Facebookregistration:
+    def __init__(self):
+        print(f"This is a constructer")
+
+    def hey(self):
+        print("This is hey method")
+
+name="Ahmed Saad"
+dob='12-12-1998'
+password='1233445678'
+gender="male"
+
+obj1=Facebookregistration()
+obj2=Facebookregistration()
+obj3=Facebookregistration()
+
+obj1.hey()

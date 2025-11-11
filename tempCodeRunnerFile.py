@@ -1,3 +1,2 @@
-sourav.roll = '1814045'
-sourav.dept = 'Biology'
-sourav.mail ='mujahid.iu.cse@gmail.com'
+    def send_money_bkash(self,phone,amoun,fee,pin,finger):
+        print(phone,amoun,fee,pin,finger)

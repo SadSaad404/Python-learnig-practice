@@ -1,0 +1,19 @@
+class Facebookregistration:
+    def __init__(self,x,y):
+        print(f"{x}\n{y}\nThis is a constructer")
+        print(x)
+        print(y)
+        print(self)
+        self.name=x
+        self.gender=y
+
+    def hey(self):
+        print("This is hey method")
+
+name="Ahmed Saad"
+dob='12-12-1998'
+password='1233445678'
+gender="male"
+
+obj1=Facebookregistration(name,gender)
+print(obj1.__dict__)
