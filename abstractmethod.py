@@ -27,13 +27,13 @@ class Nexus(MobileTransaction):
     def parent_method(self):
         print("This is Nexus method")
 
-    # def send_money_nexus(self,phone,amoun,fee,pin,otp):
-    #     print(phone,amoun,fee,pin,otp)
+    def send_money(self,phone,amoun,fee,pin,otp):
+        print(phone,amoun,fee,pin,otp)
 
 b = Bkash()
-# b.parent_method()
-# b.send_money_bkash('01968820460',100,20,12345,1)
+b.parent_method()
+b.send_money_bkash('01968820460',100,20,12345,1)
 
-# n=Nexus()
-# n.parent_method()
-# n.send_money_nexus('01746495937',100,11,654321,35467)
+n=Nexus()
+n.parent_method()
+n.send_money_nexus('01746495937',100,11,654321,35467)
